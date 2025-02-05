@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Searching in DOM</title>
+    </head>
+    <style>
+        #title{
+            color: blue;
+            background-color: bisque;
+        }
+    </style>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Help</li>
+                    <li>Contact</li>
+                </ul>
+                <input type="text" name="search" id="input">
+            </nav>
+        </header>
+        <main>
+            <div class="img">
+                <img
+                    src="https://c4.wallpaperflare.com/wallpaper/265/588/18/god-lord-krishna-wallpaper-preview.jpg"
+                    alt="image of lord kirshna">
+                <p id="para">My name is Devulapalli Abhiram</p>
+            </div>
+            <div id="pic">
+                <img
+                    src="https://th.bing.com/th/id/OIP.yOAI1OHyQb7NFHj8dOMtRQHaFh?w=750&h=560&rs=1&pid=ImgDetMain"
+                    alt="Image of krishna">
+                <p class="graph">My friend name is akuthota manohar</p>
+            </div>
+
+            <div id="title">
+                <h1>Abhiram</h1>
+                <h1>Manohar</h1>
+                <h1>Nanda</h1>
+            </div>
+        </main>
+        <footer>
+            <h2 class="foot">
+                Thank you for visiting my website
+            </h2>
+        </footer>
+        <script>
+        let img=document.getElementsByClassName("img");// this is used to get all the elements of class name="img"
+
+        console.log(img);
+        let para=document.getElementById("para").firstChild;// we can futher search in the element using firstChild, childNodes etc.
+        console.log(para);
+
+        let title=document.getElementById("title"); // this is used to get the element with id="title"
+        // title[0].style.color="black";
+        // title[1].style.color="grey";
+        // title[2].style.color="yellow";
+        console.log(title);
+
+        let cs=document.querySelectorAll(".img")// this is used to get all the elements with class name="img"
+        console.log(cs);
+
+        let ccs=document.querySelector("#pic")//The querySelector() method of the Element interface returns the first element that is a descendant of the element on which it is invoked that matches the specified group of selectors.
+        console.log(ccs);
+
+        // document.getElementById("para").style.color="blue"
+        let g=document.querySelectorAll("#pic")//The Element method querySelectorAll() returns a static (not live) NodeList representing a list of elements matching the specified group of selectors which are descendants of the element on which the method was called.
+        g[1]
+
+        let h=document.getElementsByTagName("body")// we can get the elements by their tag names
+        console.log(h);
+
+        let r=document.querySelector("#pic").getElementsByTagName("p")// we can also use these methodscom
+        console.log(r);
+
+        let t=document.getElementsByName("search")
+        console.log(t);
+    </script>
+    </body>
+</html>

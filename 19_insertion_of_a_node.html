@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #cont{
+        background-color: black;
+        color: white;
+    }
+</style>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>home</li>
+                <li>about</li>
+                <li>feedback</li>
+                <li>help</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container" id="cont" data-name="Abhiram" data-frnd="MAnohar">
+            <p>this is a webpage</p>
+            <p>this webpage is designed by abhiram</p>
+            <p>this is portfolio webpage</p>
+        </div>
+    </main>
+    <footer>
+        <p>thanks for visiting</p>
+    </footer>
+    <script>
+        let a=document.getElementsByTagName("div")[0]
+        a.innerHTML=a.innerHTML+"<h1>Hello World</h1>"// this method is used to insert new data/ nodes in the html documents.
+
+        let div=document.createElement("div")// this method is used to create new nodes and elements in the html document, in this case we created a new node called as "div".
+        div.innerHTML="<h1>new div</h1>"// we inserted a new data in the div tag created above.
+        a.appendChild(div)// this method is used to add new nodes to the document tree.we added new node "div" to the another "div" tag.
+
+        a.append(div)// this method is used to add the node at the end of the tag we mentioned.
+        a.prepend(div)// this method is used to add the node at the starting of the tag we mentioned.
+
+        a.before(div)// this method is used to add the node before the tag we mentioned.
+        a.after(div)// this method is used to add the node after the tag we mentioned.
+
+        a.replaceWith(div)// this method will replace the node with the new node we created.
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>HOME</li>
+                <li>ABOUT</li>
+                <li>CONTACT</li>
+                <li>HELP</li>
+            </ul>
+        </nav>
+    </header>
+    <script>
+        d=document.body;
+        console.log("the first child of the body tag:",d.firstChild);
+        //firstchild will return the value "text", because this will also calculates the space after the parent tag.
+        console.log("the first element of the body tag:",d.firstElementChild);
+        //firstelementchild will return the value "header", because this will return the tag which comes after the parent tag.
+
+    </script>
+</body>
+</html>

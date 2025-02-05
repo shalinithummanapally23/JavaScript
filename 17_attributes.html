@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #cont{
+        background-color: black;
+        color: white;
+    }
+</style>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>home</li>
+                <li>about</li>
+                <li>feedback</li>
+                <li>help</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container" id="cont" data-name="Abhiram" data-frnd="MAnohar">
+            <p>this is a webpage</p>
+            <p>this webpage is designed by abhiram</p>
+            <p>this is portfolio webpage</p>
+        </div>
+    </main>
+    <footer>
+        <p>thanks for visiting</p>
+    </footer>
+    
+    <script>
+        let a =cont.getAttribute("class") // this method is used to get the value of the attribute we mentioned in the method. This will return the value of the class. we can call this method using the id, here "cont" is the id of the element.
+        console.log(a);
+
+        console.log(cont.hasAttribute("style")); // this method will check that the mentioned attribute is present in the element or not. If the attribute is present then it will return true otherwise false.
+
+        console.log(cont.hasAttribute("id"));// this method will check that the mentioned attribute is present in the element or not.If the attribute is present then it will return true otherwise false.
+
+        console.log(cont.setAttribute("hidden","true"));// this method is used to set an attribute to the element . In this case we are setting the hidden attribute to true. Then the data in this element will be hidden from the original webpage
+
+        console.log(cont.setAttribute("class", "new elemt"));// this method is used to set an attribute to the element . In this case we are setting the class to the elememt. We have to declare the name of the class in the method and the value of the class in the second argument of the method.
+
+        console.log(cont.removeAttribute("hidden"));// this method is used to remove the attributes from the html document. we can also use this method to remove the classes from the element.
+
+        console.log(cont.attributes);// this method will give all the attributes of the element in a format of object.
+
+        // we can also allocate our customised attributes to the html document using "data-" keyword. This keyword is used to allocate the customised attributes to the html document.
+        console.log(cont.dataset);// this method will give all the customised attributes of the element in a format of object.
+
+        // we can also call our customised attribute using their names.
+        console.log(cont.dataset.name);
+
+
+    </script>
+</body>
+</html>

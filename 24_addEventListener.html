@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Event Listener</title>
+</head>
+<body>
+    <h1>Hello World</h1>
+    <button id="but"> click me</button>
+
+    <script>
+        
+        // addEventListener method is used add multiple events to one element
+        let a=but.addEventListener("click",function(e){
+            console.log(e);// this will return all the properties of the event.
+            console.log(e.target);// this will return the element that triggered the event. for example to get this event we have to click on the button.So, this will return the button element.
+            alert("hello world1");
+        })
+        
+
+        let b=but.addEventListener("click",function(e){
+            alert("hello world2");
+        })
+        // these two events will execute but one after another.
+        // we can also remove these addeventlistener method using another method "removeEventListener"
+        let c=prompt("if you want to add event listener to button enter 2");
+        c=Number.parseInt(c)
+        if(c==2){
+            but.removeEventListener("click",b)
+        }
+
+        //here we used function(e), "e" is an event object, we can get the properties of the event by using e ex:console.log(e)=> this will return all the properties of the event.
+    </script>
+</body>
+
+</html>

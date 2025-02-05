@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <caption>table of students</caption>
+        <thead>
+            <tr>
+                <th>S.no</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Addess</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Abhiram</td>
+                <td>18</td>
+                <td>warangal</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ram</td>
+                <td>18</td>
+                <td>vizag</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Abhi</td>
+                <td>18</td>
+                <td>vadodara</td>
+            </tr>
+        </tbody>
+    </table>
+    <div class="nun">
+        <h1>
+            abhiram
+        </h1>
+    </div>
+
+    <script>
+        t=document.body.firstElementChild
+        console.log(t)// this is used to access the table element in html document.
+        console.log(t.rows);// this is used to access the rows of the table
+        console.log(t.tHead.firstElementChild);// this is used to access the first row of the table, inside the table head.
+        console.log(t.tFoot);// this is used to access the table footer
+        console.log(t.caption);// this is used to access the table caption
+        console.log(t.tBodies);//this is used to access the table body elements
+        console.log(t.rows[0].rowIndex);// this will return the row index of the table.
+        console.log(t.rows[1].rowIndex);
+        console.log(t.rows[2].rowIndex);
+        console.log(t.rows[2].cells);// this is used to access the cells of the table, and also returns the no.of cells in the row.
+        console.log(document.body.childNodes[2]);
+    </script>
+</body>
+</html>

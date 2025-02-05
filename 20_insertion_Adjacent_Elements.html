@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="first">
+        <h1>this is a starting of webpage</h1>
+
+        <h2>this is ending of the webpage</h2>
+
+    </div>
+    
+    <script>
+        let first=document.getElementById("first")
+        first.insertAdjacentHTML("beforebegin","<div><h1>This is before begin method</h1></div>")// this method is used to add the adjacent html node in the html document, this will add the nodes before the starting of the mentioned node, this will be the outside of the node. first this method will be executed.
+
+        first.insertAdjacentHTML("beforeend","<div><h2>This is before end method</h2></div>")// this method is used to add the adjacent html node in the html document, this will add the nodes before the ending of the mentioned node, this will be the inside of the node, but, at the ending.
+
+        first.insertAdjacentHTML("afterbegin","<div><h2>This is after begin method</h2></div>")// this method is used to add the adjacent html node in the html document, this will add the nodes before the starting of the mentioned node, this will be the inside of the node and at the starting.
+
+        first.insertAdjacentHTML("afterend","<div><h2>This is after end method</h2></div>")// this method is used to add the adjacent html node in the html document, this will add the nodes before the starting of the mentioned node, this will be the outside of the node.
+    </script>
+</body>
+</html>

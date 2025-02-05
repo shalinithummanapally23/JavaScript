@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>HELLO WORLD</h1>
+    <script>
+        //  we can also run functions after the interval of time.this Settimeout method is used to execute a code block of javascript code after a time period.Here 5000 refers to the 5000 milliseconds.
+        console.log("hello abhiram");
+        let a=setTimeout(function(){
+            alert("this is a timeout method")
+        }, 5000)
+        let b=prompt("do you want to cancel the timeout");
+        if("yes"==b){
+            clearTimeout(a);//clearTimeout method is used when a we want to stop the setTimeout method.
+        }
+
+        const sum=(a,b)=>{
+            console.log("the sum of these numbers")
+            document.write(a+b);
+    
+        }
+        setTimeout(sum,2000,50,100)// this method is used to run the funtions after atime period, ( sum=function_name, time period, arguments of the sum funtion)
+
+        // setTimeInterval this method is used to run a code block again and again after a period of time.
+
+        let divi=(a)=>{
+            for(let i=0;i<=a;i++){
+                console.log(i);
+                document.write(i+1)
+            }
+        }
+        setInterval(divi,5000,9) // here this for loop will execute again and again after every 5 seconds.
+
+        // we can also stop this exection by using the "clearInterval methond"
+        clearInterval(divi)
+
+    </script>
+</body>
+</html>

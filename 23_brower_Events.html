@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>events</title>
+</head>
+<body>
+    <div class="container">
+        <button onclick='alert("this is me"); document.write("Hi, I am Abhiram") '>click me</button> 
+        after clicking on the "click me" button it will give an alert box and then it will write "Hi, I am Abhiram" in the same page.
+    </div>
+
+    <div id="abhi">
+        <h1>hello world</h1>
+        <button id="ram">Submit</button>
+    </div>
+    <script>
+        let a=document.getElementById("ram")
+        a.onclick=()=>{
+            document.write("thank you")// we can also write this in javascript also, if you write the "onclick" method in HTML and JS by default it will accept the js method.
+        }
+    </script>
+</body>
+</html>

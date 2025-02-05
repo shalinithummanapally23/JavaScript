@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul id="list" type="none">
+                <li id="home">HOME</li>
+                <li>about us</li>
+                <li>search</li>
+                <li>contact</li>
+                <li>help</li>
+                <li>your details</li>
+                <li>feedback</li>
+                <li>thanks</li>
+            </ul>
+        </nav>
+    </header>
+    <script>
+        console.log(home.innerHTML); //this innerhtml method will return the value which is inside the html tag we mentioned.This will return the value of HOME.we can use this method for only the elements which are not empty. we can call this method using only id's of the elements.
+
+        console.log(home.outerHTML);// this outerHTML method will return the outer html of the element which is HOME in this case. it will return the value of HOME along with its tags.we can call this method using only id's of the elements.
+
+        let a=document.getElementById("home")
+
+    </script>
+</body>
+</html>

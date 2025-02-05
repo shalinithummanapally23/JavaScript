@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Hello world</h2>
+
+    <script>
+        //Promises in JavaScript are a powerful tool for handling asynchronous operations. They represent a value that may be available now, in the future, or never. Promises provide a cleaner, more readable way to manage asynchronous code compared to traditional callback functions.Example
+        let promise=new Promise((resolve,reject)=>{
+            let data=10;
+            console.log("i am a promise in pending"+ data);
+            setTimeout(()=>{
+                if(data>5){
+                    
+                    console.log("i am a promise in resolved");
+                    resolve(data);
+                }
+            },5000)
+            setTimeout(()=>{
+                if(data>5){
+                    
+                    console.log("i am a promise in resolved");
+                    reject(new Error("this is a new error"));
+                }
+            },5000)
+            
+        })
+
+        promise.then((value)=>{
+            console.log("i am a promise in then"+value);
+        })
+        promise.catch((error)=>{
+            console.log("i am a promise in catch"+error);
+        })
+
+        //
+        
+let promise1=new Promise((resolve,reject)=>{
+    let a=prompt("enter the value of a:");
+    a=Number.parseInt(a)
+    let b=prompt("enter the value of b:");
+    b=Number.parseInt(b)
+    console.log("promise is in pending");
+    let c=a+b;
+    setTimeout(()=>{
+        console.log("promise is in fulfilled");
+        if(c>10){
+            console.log("promise is resolved");
+            resolve(c);
+        }
+        else{
+            console.log("promise is rejected");
+            reject(c);
+        }
+    },5000)
+})
+promise1.then((value)=>{// we can also use resolve(value) instead of value, we can declare the then and catch method in single function.
+    console.log("i am a promise in then"+value),(error)=>{
+        console.log("this an error"+error)
+    }
+})
+promise1.then(alert);// these are said to be handlers of the promises, which are used to handle the errors and the values of the promises
+promise1.catch(alert);
+// in the above case the alert function is called with the value of c which is the result of the promise, we are using resolve and reject method for single promise, if we want to use multiple promise then we have to use then and catch method for each promise. If the value of the c is greater than 10 then the promise is resolved and the alert function is called with the value of c, else the promise is rejected and the alert function is called with the value of c. this promise is in pending state until the value of c is determined. the then and catch method is used to
+// handle the result of the promise. the then method is used to handle the resolved promise and the catch method is used to handle the rejected promise. the then method is called with the value of the resolved.Mostly this method is used in database connectiveity and filehandiling method.
+    </script>
+</body>
+</html>

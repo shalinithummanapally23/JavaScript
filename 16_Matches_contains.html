@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matches Contains closest</title>
+</head>
+<body>
+    <header class="head" id="header">
+        <nav class="navi" id="naavi">
+            <ul class="list" id="lists">
+                <li>HOME</li>
+                <li>ABOUT US</li>
+                <li>CONTACT US</li>
+                <li>HELP</li>
+            </ul>
+            <div class="name_of_class">
+                <p>this is a webpage 0</p>
+            </div>
+            <div class="name_of_class">
+                <p>this is a webpage 1</p>
+            </div>
+            <div class="name_of_class">
+                <p>this is a webpage 2</p>
+            </div>
+        </nav>
+        <div class="division" id="id1">this is a notes for JAVASCRIPT</div>
+    </header>
+    <script>
+        let id=document.getElementById("header")
+        console.log(id);
+        let li=document.getElementsByClassName("head")
+        let list=document.getElementById("lists")
+        console.log(li);
+
+        console.log(document.body.firstElementChild.style.color="red");// this is used to change the color of the elements of the webpage.
+
+        console.log(id.matches(".head"));//this method is used to check if elememts matches the CSS selector like class and id, it returns true or false.
+        console.log(list.closest(".navi"));// this methos is used to look for the closest element that matches the selector like class and id, it returns the element or null if no element is found.
+        console.log(id.contains(naavi));// this method is used to check if the element contains the other element, it returns true or false.suppose you are seaching with the id you have to use the id name of other element which contains in it. here "naavi" is the id name of other elements.
+        console.log(document.body.getElementsByClassName("navi")[0]);
+        console.log(document.body.getElementsByClassName("navi")[1]);
+        console.log(document.body.getElementsByClassName("navi")[2]);
+        console.log(document.body.getElementsByClassName("navi")[3]);
+
+
+        
+    </script>
+</body>
+</html>
